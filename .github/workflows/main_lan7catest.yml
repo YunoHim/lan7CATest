@@ -52,4 +52,4 @@ jobs:
           app-name: 'lan7CAtest'
           slot-name: 'Production'
           package: .
-          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_0C4247B9F6AF4D0C9A8DBCF8BCE6D1E5 }}
+          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_7275B083A701460786D7F4671F895D69 }}
